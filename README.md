@@ -1,3 +1,18 @@
+# Gestion Étudiants React
+
+## Description
+A simple student management application built with React.
+
+## Technologies
+- React
+- JavaScript
+- Vite
+
+## Features
+- Add a student
+- Display students
+- Edit student information
+- Delete a student
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
